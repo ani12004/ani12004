@@ -1,3 +1,4 @@
+
 <!--
 BIOME / OS · Anil Suthar's GitHub profile
 A nature-inspired developer interface with BRINK as the flagship build.
@@ -67,11 +68,18 @@ Artwork is locally bundled. The optional repository signal reads public reposito
 <table>
   <tr>
     <td colspan="2" valign="top">
-      <img src="./assets/project-brink.png" width="100%" alt="BRINK flagship project illustration: a Discord bot represented by a bot mark and connected community nodes" />
-      <h3>BRINK · Discord Bot</h3>
+      <a href="https://brinkbot.vercel.app/" title="Visit BRINK website">
+        <img src="./assets/project-brink.png" width="100%" alt="BRINK flagship project illustration: a Discord bot represented by a bot mark and connected community nodes" />
+      </a>
+      <h3><a href="https://brinkbot.vercel.app/">BRINK · Discord Bot ↗</a></h3>
       <p><b>A better foundation for growing communities.</b></p>
       <p>BRINK is an independently developed, multi-purpose Discord bot focused on useful server tools and everyday community workflows. The goal is to make capable bot functionality more approachable, without making communities pay a premium just to cover the basics.</p>
       <p>I'm developing the bot around a consistent command experience, practical functionality and dependable day-to-day operation. It is currently deployed on AWS EC2.</p>
+      <p>
+        <a href="https://brinkbot.vercel.app/">
+          <img src="https://img.shields.io/badge/VISIT_BRINK-Open%20website-9BCEAC?style=for-the-badge&labelColor=16362F&color=356F58" alt="Visit BRINK website" />
+        </a>
+      </p>
       <code>Discord Bot</code> <code>Community Tools</code> <code>AWS EC2</code>
     </td>
   </tr>
