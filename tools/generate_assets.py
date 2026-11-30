@@ -148,19 +148,20 @@ def identity():
 
 def project(which):
  specs={
- 'prompt':('01','PROMPT FORGE','STUDIO','PROMPT ENGINEERING','NEXT.JS  /  GEMINI','#62DDB0'),
- 'gini':('02','GINI 2.0','', 'AI COMPANION','TELEGRAM  /  GEMINI','#D4C18A'),
- 'imperium':('03','IMPERIUM','', 'COMMUNITY AUTOMATION','DISCORD  /  BOT','#B1B4ED'),
+ 'brink':('01','BRINK','', 'COMMUNITY BOT','DISCORD  /  BOT  /  AWS EC2','#79D6AE'),
+ 'prompt':('02','PROMPT FORGE','STUDIO','PROMPT ENGINEERING','NEXT.JS  /  GEMINI','#62DDB0'),
+ 'gini':('03','GINI 2.0','', 'AI COMPANION','TELEGRAM  /  GEMINI','#D4C18A'),
  'quantum':('04','QUANTUMFLOW','BLR', 'TRAFFIC SYSTEMS RESEARCH','VISION  /  SUMO  /  QUBO','#84C5C0')}
  n,name,second,kicker,tags,accent=specs[which]
  w,h=536,293;s=S(w,h);s.rect(0,0,w,h,'url(#bg)');grid(s,35,.034);s.rect(2,2,w-4,h-4,'none',14,'#567D66',1)
  s.tx(27,40,'PROJECT   /   '+n,12,accent,800,2)
  s.tx(510,40,'●   FIELD EXPERIMENT',10,C['sage'],600,1,anchor='end')
  s.line(25,56,511,56,'#547565',1,.7)
- # pseudo-interface vignette right
- s.rect(302,80,207,155,'#22473D',15,'#658C77',1)
- s.rect(302,80,207,32,'#345C4D',12)
- for i,col in enumerate([C['orange'],C['gold'],C['mint']]):s.cir(321+i*14,96,3,col)
+ # A small illustrative vignette. BRINK uses a freestanding bot mark, not a dashboard mockup.
+ if which!='brink':
+  s.rect(302,80,207,155,'#22473D',15,'#658C77',1)
+  s.rect(302,80,207,32,'#345C4D',12)
+  for i,col in enumerate([C['orange'],C['gold'],C['mint']]):s.cir(321+i*14,96,3,col)
  if which=='prompt':
   for i,(a,b,c) in enumerate([('SYSTEM','You are a useful...',''),('CONTEXT','Knowledge + goals',''),('OUTPUT','Structured + reliable','')]):
    y=128+i*31;s.rect(317,y,176,25,'#183A31',5);s.tx(326,y+10,a,7,accent,700,1);s.tx(326,y+20,b,9,C['pale'],500)
@@ -168,9 +169,18 @@ def project(which):
   s.cir(352,145,18,accent,opacity=.7);s.tx(352,150,'✦',21,C['bg'],700,anchor='middle')
   for i,l in enumerate(['Query understood','Signal cross-checked','Response composed']):
    y=127+i*31;s.rect(377,y,115,25,'#173A31',7);s.tx(385,y+16,l,9,C['pale'])
- elif which=='imperium':
-  for i,l in enumerate(['MODERATION','COMMUNITY','AUTOMATION']):
-   y=126+i*31;s.cir(329,y+9,5,accent,opacity=.65);s.tx(344,y+13,l,10,C['pale'],600,1);s.line(319,y+25,486,y+25,'#668779',1,.35)
+ elif which=='brink':
+  # Abstract bot mark and connected command nodes, not a dashboard mockup.
+  s.cir(405,157,66,'none',accent,1.2,opacity=.42)
+  s.cir(405,157,48,'#173A30',accent,1.4,opacity=.95)
+  s.rect(375,137,60,43,'#284F40',12,accent,1.2)
+  s.line(405,124,405,137,accent,2);s.cir(405,121,4,accent)
+  s.cir(392,156,5,C['pale']);s.cir(418,156,5,C['pale'])
+  s.path('M390 167 Q405 178 420 167',stroke=accent,sw=2)
+  for x,y in [(339,107),(471,107),(405,228)]:
+   s.line(405,157,x,y,accent,1.4,.55);s.cir(x,y,6,'#173A30',accent,1.2)
+  s.tx(324,250,'COMMANDS',8,C['pale'],700,anchor='middle')
+  s.tx(486,250,'COMMUNITY',8,C['pale'],700,anchor='middle')
  elif which=='quantum':
   for i in range(5):
    s.line(322+i*35,127,322+i*35,201,C['faint'],1,.22)
@@ -182,7 +192,7 @@ def project(which):
  s.tx(27,96,kicker,11,accent,700,1.2)
  s.tx(26,147,name,33,C['cream'],800,spacing=-.9)
  if second:s.tx(27,180,second,30,C['cream'],800)
- s.tx(27,216,'EXPLORE THE BUILD  >',11,C['mint'],700,1.1)
+ s.tx(27,216,'FLAGSHIP PROJECT' if which=='brink' else 'EXPLORE THE BUILD  >',11,C['mint'],700,1.1)
  s.rect(26,246,267,27,'#294D3F',10)
  s.tx(37,264,tags,10,C['pale'],600,1)
  return s
@@ -279,7 +289,7 @@ if __name__=='__main__':
  save_png(section_bar(),'section-bar.png')
  save_png(telemetry(),'telemetry.png')
  save_png(identity(),'identity.png')
- for n in ['prompt','gini','imperium','quantum']:save_png(project(n),f'project-{n}.png')
+ for n in ['brink','prompt','gini','quantum']:save_png(project(n),f'project-{n}.png')
  save_png(ecosystem(),'ecosystem.png')
  save_png(stack_ribbon(),'stack-ribbon.png')
  save_png(pipeline(.65),'pipeline-still.png')

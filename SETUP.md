@@ -1,68 +1,72 @@
-# BIOME / OS · Profile install and customization
+# BIOME / OS · Profile setup and customization
 
-This package is a **real GitHub profile README**, built for `github.com/ani12004/ani12004`. It includes self-hosted artwork and lightweight GIF loops. The project graphics are conceptual illustrations, not application screenshots.
+This is the GitHub profile README package for `github.com/ani12004/ani12004`. It includes locally bundled artwork, the BRINK project illustration and an optional public-repository activity panel.
 
-## Windows install (recommended)
+## Install on Windows
 
-1. Unzip the **whole folder** (do not copy only `README.md`).
-2. Open `INSTALL_WINDOWS.cmd` by double-clicking, or run it from CMD.
-3. Review the staged files when prompted, then select **Y** to publish.
-4. The installer **clones the repository to a new `Anil_Biome_Live` directory** beside the extracted folder. It never force-pushes and doesn't depend on your earlier local folders, including a rebase-conflicted directory.
-
-If you still have a rebase conflict in **a different earlier folder**, it remains independent. You can cancel it separately there with `git rebase --abort`, but **do not run that inside a freshly cloned repository**.
-
-## Manual commands from the extracted directory (CMD)
+1. Download or clone the profile repository: `https://github.com/ani12004/ani12004`.
+2. Extract this package.
+3. Copy the package contents into the profile repository root, preserving the `.git` directory in the cloned repository.
+4. Review the changed files, then publish them:
 
 ```bat
-cd /d D:\downloads
-git clone https://github.com/ani12004/ani12004.git Anil_Biome_Live
-robocopy "D:\downloads\Anil_Biome_OS_GitHub" "D:\downloads\Anil_Biome_Live" /E /XD .git
-cd /d D:\downloads\Anil_Biome_Live
-git add README.md SETUP.md assets tools .github\workflows\refresh-biome.yml
+git add README.md SETUP.md assets tools .github/workflows
 git status
-git commit -m "style: launch nature-inspired BIOME OS GitHub profile"
-git pull --rebase origin main
-git push -u origin main
+git diff --cached
+git commit -m "Update profile with BRINK project and BIOME artwork"
+git push origin main
 ```
 
-**Important:** If `git pull --rebase` has a conflict, stop and resolve it before pushing. Never use `git push --force` just to publish a README.
+Do not copy this package's files over an unrelated repository. Do not use force-push to publish the profile.
 
-## Live repository signal (optional)
+## Artwork
 
-The profile already includes `assets/activity.svg` as a static initial snapshot. The included `.github/workflows/refresh-biome.yml` action can generate a fresh public-repository activity panel from the GitHub API, scheduled once daily.
+The README uses local images from `assets/`; it does not hotlink to an external design mockup.
 
-To activate it:
+- `assets/brink-hero.png`: new BIOME × BRINK profile banner.
+- `assets/brink-landscape-source.jpg`: bundled landscape source used to compose the banner.
+- `assets/project-brink.png`: BRINK Discord bot project illustration. It is artwork, not a screenshot.
+- `assets/project-prompt.png`, `assets/project-gini.png`, `assets/project-quantum.png`: other selected project cards.
+- `assets/ecosystem.png` and `assets/stack-ribbon.png`: technical ecosystem and stack panels.
+- `assets/pipeline-loop.gif`: animated engineering workflow.
+- `assets/activity.svg`: self-hosted public-repository activity snapshot.
 
-1. On GitHub, open the profile repository, **Actions** tab, **Refresh BIOME OS repository signal**.
-2. Use **Run workflow** on `main`. If GitHub prompts to enable Actions, do so first.
-3. Make sure repository **Settings → Actions → General → Workflow permissions** allows read/write access if GitHub reports an insufficient permission error. Organizational policies may prevent changes.
-4. The workflow fetches public repositories only. It writes `assets/activity.svg`, commits only if changed, and has no paid external dependencies.
+To recompose the BRINK banner after changing the source image, run:
 
-The workflow may be subject to GitHub Actions schedule delays and public API availability. It is not real-time telemetry.
+```bat
+python -m pip install pillow
+python tools\compose_brink_artwork.py
+```
 
-## Customization
-
-- `README.md`: profile information, sections and links.
-- `assets/hero-loop.gif`: animated hero image. `assets/hero-still.png`: static version.
-- `assets/project-*.png`: original project cards.
-- `assets/ecosystem.png`: technical network panel.
-- `assets/pipeline-loop.gif`: animated workflow.
-- `assets/activity.svg`: self-hosted repo activity snapshot.
-- `tools/generate_assets.py`: editable artwork generator; adjust colors and typography in `C`, then regenerate with:
+To regenerate the vector-based BIOME artwork, install Pillow and CairoSVG, then run:
 
 ```bat
 python -m pip install pillow cairosvg
 python tools\generate_assets.py
 ```
 
-On Windows, CairoSVG may require a Cairo runtime; the generator is optional because all finished images are already bundled.
+The vector artwork generator also creates `project-brink.png`; it does not require access to the BRINK repository.
 
-The generator is optional for using the README. The actual profile needs no Python process and no server to display its artwork.
+## Optional repository signal
 
-### GitHub README constraints
+The included `.github/workflows/refresh-biome.yml` workflow can refresh `assets/activity.svg` once daily or manually from the Actions tab.
 
-GitHub strips custom JavaScript, style tags and much CSS in READMEs. For this reason the design uses custom GIF/PNG assets, standard headings, linked image cards, semantic tables, working anchor links and interactive `<details>` elements. An interactive website experience in the literal sense requires a separately hosted page; this design takes GitHub Markdown as far as it reasonably goes without fake buttons or broken interactions.
+1. Open the profile repository's **Actions** tab.
+2. Select **Refresh BIOME OS repository signal**.
+3. Use **Run workflow** on `main`.
+4. Ensure repository settings permit the workflow's `GITHUB_TOKEN` to write repository contents if GitHub reports a permissions error.
 
-### Sources and link checks
+The workflow reads public repositories only. It writes `assets/activity.svg` and commits only when the generated file changes. GitHub may delay scheduled workflow runs, so the panel is not real-time telemetry.
 
-The linked public project repositories are `ani12004/Prompt-Forge-Studio`, `ani12004/gini-2.0` and `ani12004/Imperium`. The QuantumFlow BLR capstone is presented without inventing a public link. The profile is intentionally not displaying made-up project metrics or contribution counts.
+## Customization
+
+- `README.md`: profile content, selected builds, sections and links.
+- `tools/compose_brink_artwork.py`: composes the profile banner from its bundled landscape image.
+- `tools/generate_assets.py`: generates the vector-based cards, diagrams and animated workflow.
+- `.github/workflows/refresh-biome.yml`: optional repository activity refresh.
+
+The BRINK project is presented without a source-code link. Keep that card unlinked while its repository remains private.
+
+## GitHub README constraints
+
+GitHub strips custom JavaScript, style tags and much CSS in READMEs. This design uses local PNG/GIF/SVG artwork, standard Markdown, HTML tables, working anchor links and interactive `<details>` elements. A fully interactive product experience requires a separately hosted application; the profile README stays within GitHub's supported rendering model.

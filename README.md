@@ -1,13 +1,12 @@
 <!--
-BIOME / OS  ·  Anil Suthar's GitHub profile
-Designed as a nature-inspired developer interface that works inside GitHub README limitations.
-Artwork is locally bundled, never hotlinked to a design mockup.
-The SVG activity panel is optional and can be refreshed by the included GitHub Action.
+BIOME / OS · Anil Suthar's GitHub profile
+A nature-inspired developer interface with BRINK as the flagship build.
+Artwork is locally bundled. The optional repository signal reads public repositories only.
 -->
 
 <div align="center">
   <a href="https://www.anilsuthar.tech/" title="Explore Anil's portfolio">
-    <img src="./assets/hero-loop.gif" width="100%" alt="Animated BIOME OS landscape and developer terminal introducing Anil Suthar, cloud, DevOps, applied AI and product engineering" />
+    <img src="./assets/brink-hero.png" width="100%" alt="Anil Suthar's developer profile in a moonlit emerald forest, featuring BRINK, a Discord bot" />
   </a>
 </div>
 
@@ -27,9 +26,9 @@ The SVG activity panel is optional and can be refreshed by the included GitHub A
 
 <br>
 
-<img src="./assets/section-bar.png" width="100%" alt="Section overview: the person, the builds, the stack and the process" />
+<img src="./assets/section-bar.png" width="100%" alt="Profile sections: the person, the builds, the stack and the process" />
 
-<img src="./assets/telemetry.png" width="100%" alt="Four illustrated developer focus panels: cloud native systems, applied AI, engineering, and creative technology" />
+<img src="./assets/telemetry.png" width="100%" alt="Developer focus areas: cloud-native systems, applied AI, engineering and creative technology" />
 
 ## Field guide
 
@@ -38,12 +37,12 @@ The SVG activity panel is optional and can be refreshed by the included GitHub A
     <td width="56%" valign="top">
       <h3>Hey, I'm Anil. I build things that make complexity useful.</h3>
       <p>I'm a <b>B.Tech Computer Science student specializing in Cloud Computing</b> at Alliance University, Bengaluru (2023–2027), and an <b>AI Intern</b> working across generative AI, computer vision and automation.</p>
-      <p>I like projects where the infrastructure is thoughtful, the AI is practical and the interface is a pleasure to use. My interests range from cloud-native engineering and developer tools to creative coding, simulation and 3D experiences.</p>
-      <p><b>Current direction:</b> building dependable AI-assisted workflows, scalable services and tools with real-world utility.</p>
+      <p>My interests sit around cloud infrastructure, DevOps, backend engineering and practical AI. I enjoy building products from the ground up, understanding how their systems work and making them dependable.</p>
+      <p><b>Current direction:</b> building BRINK, a multi-purpose Discord bot, while exploring reliable cloud systems and useful developer tooling.</p>
       <blockquote>Good systems should be powerful under the hood and simple on the surface.</blockquote>
     </td>
     <td width="44%" valign="top">
-      <img src="./assets/identity.png" width="100%" alt="Illustrated personal developer card identifying Anil as a Bengaluru-based AI intern and Cloud Computing student" />
+      <img src="./assets/identity.png" width="100%" alt="Anil Suthar profile card: Cloud Computing student at Alliance University and AI intern" />
     </td>
   </tr>
 </table>
@@ -53,7 +52,7 @@ The SVG activity panel is optional and can be refreshed by the included GitHub A
   <br>
   <table>
     <tr><td><b>🌱 Currently learning</b></td><td>AI agents, LLM systems, orchestration and scalable infrastructure</td></tr>
-    <tr><td><b>🔧 Favorite work</b></td><td>Engineering workflows, APIs, automation, developer tooling and applied vision</td></tr>
+    <tr><td><b>🔧 Favorite work</b></td><td>Backend systems, bot development, APIs, automation and cloud operations</td></tr>
     <tr><td><b>🎨 Creative side</b></td><td>Unreal Engine, Unity, Blender and interactive products</td></tr>
     <tr><td><b>🤝 Collaborations</b></td><td>Open-source tools, product experiments and interesting engineering problems</td></tr>
   </table>
@@ -63,31 +62,35 @@ The SVG activity panel is optional and can be refreshed by the included GitHub A
 
 ## Selected builds
 
-> Some of the things I've shipped, researched or experimented with. The cards below are UI illustrations, not product screenshots.
+> A few things I've built, shipped, researched or experimented with. The cards are original illustrations, not product screenshots.
 
 <table>
+  <tr>
+    <td colspan="2" valign="top">
+      <img src="./assets/project-brink.png" width="100%" alt="BRINK flagship project illustration: a Discord bot represented by a bot mark and connected community nodes" />
+      <h3>BRINK · Discord Bot</h3>
+      <p><b>A better foundation for growing communities.</b></p>
+      <p>BRINK is an independently developed, multi-purpose Discord bot focused on useful server tools and everyday community workflows. The goal is to make capable bot functionality more approachable, without making communities pay a premium just to cover the basics.</p>
+      <p>I'm developing the bot around a consistent command experience, practical functionality and dependable day-to-day operation. It is currently deployed on AWS EC2.</p>
+      <code>Discord Bot</code> <code>Community Tools</code> <code>AWS EC2</code>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/ani12004/Prompt-Forge-Studio"><img src="./assets/project-prompt.png" width="100%" alt="Prompt Forge Studio project interface illustration" /></a>
       <h3><a href="https://github.com/ani12004/Prompt-Forge-Studio">Prompt Forge Studio ↗</a></h3>
       A workspace for creating, refining and managing AI prompts, built with Next.js and Gemini integration.
-      <br><br><code>Prompt Engineering</code> <code>Next.js</code> <code>Gemini</code>
+      <br><br><code>Next.js</code> <code>Gemini</code> <code>Prompt Workflows</code>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/ani12004/gini-2.0"><img src="./assets/project-gini.png" width="100%" alt="Gini 2.0 AI companion project interface illustration" /></a>
+      <a href="https://github.com/ani12004/gini-2.0"><img src="./assets/project-gini.png" width="100%" alt="Gini 2.0 AI companion project illustration" /></a>
       <h3><a href="https://github.com/ani12004/gini-2.0">Gini 2.0 ↗</a></h3>
       A Telegram AI companion with Gemini-powered conversation and a misinformation-checking focus.
       <br><br><code>Telegram</code> <code>Generative AI</code> <code>Automation</code>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/ani12004/Imperium"><img src="./assets/project-imperium.png" width="100%" alt="Imperium community bot project interface illustration" /></a>
-      <h3><a href="https://github.com/ani12004/Imperium">Imperium ↗</a></h3>
-      A multi-purpose Discord bot focused on moderation, community experiences and automation.
-      <br><br><code>Discord Bot</code> <code>Community</code> <code>Automation</code>
-    </td>
-    <td width="50%" valign="top">
+    <td colspan="2" valign="top">
       <img src="./assets/project-quantum.png" width="100%" alt="QuantumFlow BLR traffic optimization research interface illustration" />
       <h3>QuantumFlow BLR · Capstone</h3>
       Research combining computer vision, traffic simulation and adaptive signal optimization using classical and quantum-inspired approaches.
@@ -102,9 +105,9 @@ The SVG activity panel is optional and can be refreshed by the included GitHub A
 
 ## The ecosystem
 
-<img src="./assets/ecosystem.png" width="100%" alt="Network diagram connecting development fundamentals with Cloud and DevOps, applied AI, product engineering, automation and creative technology" />
+<img src="./assets/ecosystem.png" width="100%" alt="Network diagram connecting foundations, cloud and DevOps, applied AI, product engineering, automation and creative technology" />
 
-<img src="./assets/stack-ribbon.png" width="100%" alt="Three rows of developer modules covering programming languages, cloud and platform engineering, AI and creative development" />
+<img src="./assets/stack-ribbon.png" width="100%" alt="Developer toolbox covering programming languages, cloud and platform engineering, AI and creative development" />
 
 <details>
   <summary><b>⚙️ Open the full toolbox</b> · methods, frameworks and adjacent interests</summary>
@@ -131,7 +134,7 @@ The SVG activity panel is optional and can be refreshed by the included GitHub A
 
 <br>
 
-<img src="./assets/terminal.png" width="100%" alt="Illustrated terminal containing a short developer philosophy emphasizing thoughtful design, testing and shipping useful products" />
+<img src="./assets/terminal.png" width="100%" alt="Developer philosophy terminal illustration emphasizing thoughtful design, testing and useful products" />
 
 <details>
   <summary><b>🧪 Read the lab notes</b> · what a prototype needs before it becomes a real product</summary>
@@ -153,7 +156,7 @@ The SVG activity panel is optional and can be refreshed by the included GitHub A
 ## Repository signal
 
 <div align="center">
-  <img src="./assets/activity.svg" width="100%" alt="Self-hosted public GitHub repository activity panel. Updated by an optional scheduled GitHub Action." />
+  <img src="./assets/activity.svg" width="100%" alt="Self-hosted public GitHub repository activity panel, refreshed by an optional scheduled GitHub Action" />
   <sub>Public repository snapshot · generated automatically when the included workflow is enabled. No visitor counters or fabricated metrics.</sub>
 </div>
 
